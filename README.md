@@ -2,7 +2,9 @@
 
 `NET-CLASS-SKILL` —— 本地优先的网课学习辅助工具：把课程里的题目汇总到本机，做成可复习的练习集；错题重练、进度记录、成绩回看，全在本地完成。
 
-`Node.js >= 16` · `零运行时依赖` · `本地存储` · `测试 26/26`
+`Node.js >= 16` · `零运行时依赖` · `本地存储` · `测试 26/26` · `MIT License`
+
+[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](./LICENSE)
 
 ---
 
@@ -247,7 +249,9 @@ node tests/handler-compat.js  # 8 通过
 
 ## 附录 B · 许可与致谢
 
-本仓库代码 MIT。
+本仓库代码以 **MIT License** 开源，Copyright (c) 2026 Tat-akat。完整条款见 [LICENSE](./LICENSE)。
+
+你可以自由使用、修改、分发、商用，只需保留版权声明与许可文本。
 
 `vendor/ocsjs/` 是 [OCS](https://github.com/ocsjs/ocsjs) 的源码快照，版权归原作者 enncy，遵循其 MIT 许可，见 `vendor/ocsjs/LICENSE`；它只用于对照接口与算法实现，不参与运行。
 

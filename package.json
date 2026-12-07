@@ -26,6 +26,14 @@
   "engines": {
     "node": ">=16"
   },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Tat-akat/NET-CLASS-SKILL.git"
+  },
+  "homepage": "https://github.com/Tat-akat/NET-CLASS-SKILL#readme",
+  "bugs": {
+    "url": "https://github.com/Tat-akat/NET-CLASS-SKILL/issues"
+  },
   "license": "MIT",
   "private": true
 }
