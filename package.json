@@ -1,0 +1,31 @@
+{
+  "name": "net-class-skill",
+  "version": "1.0.0",
+  "description": "把 OCS 网课助手的题库接到当前 agent：本地桥接服务 + 官方匹配算法移植 + agent CLI",
+  "main": "lib/server.js",
+  "bin": {
+    "ocs-agent-tiku": "bin/tiku-server.js",
+    "tiku": "bin/tiku.js"
+  },
+  "scripts": {
+    "start": "node bin/tiku-server.js",
+    "test": "node tests/selftest.js && node tests/e2e.js && node tests/handler-compat.js",
+    "test:match": "node tests/selftest.js",
+    "test:e2e": "node tests/e2e.js",
+    "test:compat": "node tests/handler-compat.js"
+  },
+  "keywords": [
+    "ocs",
+    "ocsjs",
+    "online-course",
+    "agent",
+    "skill",
+    "tiku",
+    "answerer"
+  ],
+  "engines": {
+    "node": ">=16"
+  },
+  "license": "MIT",
+  "private": true
+}

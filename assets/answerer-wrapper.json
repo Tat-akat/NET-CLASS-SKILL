@@ -1,0 +1,21 @@
+{
+  "name": "本地 Agent",
+  "homepage": "http://127.0.0.1:8787",
+  "url": "http://127.0.0.1:8787/search",
+  "method": "post",
+  "type": "GM_xmlhttpRequest",
+  "contentType": "json",
+  "responseType": "json",
+  "headers": {
+    "Content-Type": "application/json"
+  },
+  "data": {
+    "title": "${title}",
+    "options": "${options}",
+    "type": "${type}",
+    "images": "${images}",
+    "suggestion_title": "${suggestion_title}",
+    "suggestion_options": "${suggestion_options}"
+  },
+  "handler": "return (res) => {\n  if (!res || res.code !== 0 || !res.data || res.data.status !== 'answered') return undefined;\n  var d = res.data;\n  var list = (Array.isArray(d.answers) && d.answers.length) ? d.answers : [d.answer];\n  list = list.filter(function (a) { return a !== undefined && a !== null && String(a).trim() !== \"\"; });\n  if (!list.length) return undefined;\n  return [d.question, list.map(String).join('===')];\n}"
+}

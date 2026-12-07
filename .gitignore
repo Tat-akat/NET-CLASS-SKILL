@@ -1,0 +1,22 @@
+# 依赖
+node_modules/
+npm-debug.log*
+pnpm-debug.log*
+
+# 运行时产物
+.ocs-agent/
+*.log
+tmp/
+.tmp/
+
+# 本地配置（可能含真实账号/cookie，绝不入库）
+config.local.json
+*.cookie
+*.session
+
+# 编辑器 / 系统
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+desktop.ini
